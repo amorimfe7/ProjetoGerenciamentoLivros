@@ -1,0 +1,3 @@
+- Classe -> onde estão guardados os métodos
+    - Método -> onde faz o processamento do que quisermos (ex: add na listaUsuarios,
+                percorre um array, faz um calculo.. etc)
